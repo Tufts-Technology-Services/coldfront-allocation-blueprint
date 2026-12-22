@@ -61,7 +61,7 @@ def apply_blueprint(allocation_id):
     }
 
 
-def compare_with_blueprints(create_missing):
+def compare_with_blueprints(create_missing):  # noqa: C901 - to split: compare one allocation in a helper
     """Compare every active allocation of a resource with a blueprint against that blueprint.
 
     Returns a dict of ``checked``, how many allocations were checked, and these lists:
